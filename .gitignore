@@ -2,3 +2,5 @@
 *.env
 # logs/*.log
 # *.log
+combined.log
+/logs/combined.log
